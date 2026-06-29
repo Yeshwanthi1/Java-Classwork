@@ -1,0 +1,15 @@
+package com.java.basics.userdefined;
+class Sample
+{
+int a,b;
+Sample()
+{
+a=100;
+b=200;
+System.out.prinltn("This is a sample class construter from user defined package");
+void display()
+{
+System.out.println("the value of a is "+a);
+System.out.println("the value of b is "+b);
+}
+}
